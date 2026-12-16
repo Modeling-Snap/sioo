@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIOO+ — SINYA OONO + α</title>
+<meta name="description" content="SIOO+（SINYA OONO + α）— 大野慎也の創作の入口。アート、音楽、ファッション、茶室の研究。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&family=Sora:wght@300;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfbf9;--sf:#fff;--ink:#111214;--mu:#5c6068;--ln:rgba(17,18,20,.16);--ac:#111214;--ok:#1f6b45}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.65 "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+.draft{background:#efefec;color:var(--mu);font-size:13px;padding:8px max(5vw,16px);text-align:center}
+.draft b{color:var(--ac);font-weight:700}
+header.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(32px,6vw,80px)}
+h1{font:600 clamp(40px,7vw,64px)/1.02 Sora,sans-serif;margin:0 0 6px;letter-spacing:.02em}
+h1 span{color:var(--mu);font-weight:300}
+.who{font-size:17px;margin:0 0 18px}
+.lead{color:var(--mu);margin:0 0 22px;max-width:34em}
+.eps{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mu)}
+.eps i{width:22px;height:22px;border-radius:50%;border:1px solid var(--ln);display:inline-block}
+.eps .sep{width:1px;height:22px;background:var(--ln);margin:0 6px}
+#art{width:100%;aspect-ratio:1/1;max-height:520px;display:block;border-radius:6px;background:#fff;border:1px solid var(--ln)}
+h2{font:600 26px/1.15 Sora,"Zen Kaku Gothic New",sans-serif;margin:0 0 4px}
+.sec{border-top:1px solid var(--ln)}
+.sec p.d{color:var(--mu);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.lk{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;background:var(--sf);border:1px solid var(--ln);border-radius:6px;text-decoration:none;min-height:116px;transition:border-color .2s}
+a.lk:hover,a.lk:focus-visible{border-color:var(--ac);outline:none}
+.lk .t{font-weight:700;font-size:17px}
+.lk .s{color:var(--mu);font-size:14px}
+.lk .st{margin-top:auto;font-size:13px;color:var(--ok)}
+.lk.wait{border-style:dashed}
+.lk.wait .st{color:#8a5a00}
+.lk.off{opacity:.55}
+.lk.off .st{color:var(--mu)}
+.two{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(12px,3vw,40px)}
+footer{color:var(--mu);font-size:14px}
+footer .nm{color:var(--ink);font-size:20px;font-weight:700;margin:0}
+footer .mail{color:var(--ink);font-size:17px}
+.mds{background:#111214;color:#fbfbf9}
+.mds h2{color:#fbfbf9}
+.mds .d{color:#b9bcc3!important}
+.mds .lk{background:#1b1d21;border-color:rgba(251,251,249,.2)}
+.mds .lk .s{color:#b9bcc3}
+.mds .lk .st{color:#8fd3b0}
+.mds a.lk:hover,.mds a.lk:focus-visible{border-color:#fbfbf9}
+.kick{font:600 13px/1 Sora,sans-serif;letter-spacing:.18em;color:var(--mu);margin:0 0 10px}
+@media(max-width:760px){header.band{grid-template-columns:1fr}#art{max-height:none}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band in">
+  <div>
+    <p class="kick">ART ・ MUSIC ・ FASHION</p>
+    <h1>SIOO<span>+</span></h1>
+    <p class="who">SINYA OONO + α</p>
+    <p class="lead">2009年から描き続けるパターンアートを起点に、音楽、ファッション、茶室の研究へ。作者の色を消さずに広げていく、大野慎也の創作の入口です。</p>
+    <div class="eps" aria-label="ブランドの色の順番">
+      <i style="background:#ffffff"></i><i style="background:#111"></i><i style="background:#8a8d93"></i><b class="sep" aria-hidden="true"></b><i style="background:#1f2a44"></i><i style="background:#6b4a2f"></i><i style="background:#3f7d5c"></i><i style="background:#3b6aa8"></i><i style="background:#b8433a"></i>
+      <span>白・黒・灰のグレースケールに、紺、茶、緑、青、赤</span>
+    </div>
+  </div>
+  <svg id="art" viewBox="0 0 480 480" role="img" aria-label="パターンアートを思わせる幾何学模様"></svg>
+</header>
+
+<section class="band sec"><div class="in two">
+  <div><h2>Art</h2><p class="d">パターンアートと、AIによる再解釈</p></div>
+  <div class="grid" id="g-art"></div>
+</div></section>
+
+<section class="band sec"><div class="in two">
+  <div><h2>Music</h2><p class="d">TuneCore経由で各ストリーミングへ</p></div>
+  <div class="grid" id="g-music"></div>
+</div></section>
+
+<section class="band sec"><div class="in two">
+  <div><h2>Fashion</h2><p class="d">メゾン構想の手前の、素材と色の研究</p></div>
+  <div class="grid" id="g-fashion"></div>
+</div></section>
+
+<section class="band sec"><div class="in two">
+  <div><h2>Tea room</h2><p class="d">持ち運べる茶室と、茶室テーマパークの研究</p></div>
+  <div class="grid" id="g-tea"></div>
+</div></section>
+
+<section class="band sec"><div class="in two">
+  <div><p class="kick">ARCHITECTURE ・ REAL ESTATE</p><h2>Modeling Snap</h2><p class="d">建築と事業設計の仕事</p></div>
+  <div class="grid"><a class="lk" href="https://modeling-snap.com" target="_blank" rel="noopener"><span class="t">modeling-snap.com</span><span class="s">事業設計型アーキテクト／建築・不動産のご相談</span><span class="st">公開中</span></a></div>
+</div></section>
+
+<footer class="band sec"><div class="in two">
+  <div><h2>Contact</h2></div>
+  <div>
+    <p class="nm">大野 慎也　SINYA OONO</p>
+    <p class="mail">mds@modeling-snap.com</p>
+  </div>
+</div></footer>
+
+<script>
+{
+const L={
+art:[
+ {t:"COSMIC CIPHER ARCHIVE — ANNEX",s:"AIたちの反転した世界。Geminiによる二次作品の展示館",u:"https://modeling-snap.github.io/sioo-cosmic-cipher-archive/",st:"公開中",k:""},
+ {t:"本館 Instagram @composition_sioo",s:"原画をじっくり見る場所",u:"https://www.instagram.com/composition_sioo/",st:"Instagram",k:""},
+ {t:"ANNEX 2",s:"Claudeの解釈を集める別館",u:"",st:"準備中",k:"off"}
+],
+music:[
+ {t:"Spotify — SINYA OONO",s:"アーティストページ",u:"https://open.spotify.com/artist/4n2Ju6gLM7ieDG8aWJVYH4",st:"12/18『Self-Updates: Dawn』配信開始",k:""},
+ {t:"note 音楽制作ノート",s:"初EP『Self-Updates: Dawn』のこと",u:"https://note.com/sinyaoono/n/n267fcbad81c4",st:"公開中",k:""},
+ {t:"Love-Hatch ／ TOKYO",s:"次のリリース",u:"",st:"近日公開",k:"off"}
+],
+fashion:[
+ {t:"研究ノート Instagram @iroto_sozai.lab",s:"藍・漆・黒竹など、色と素材の研究",u:"https://www.instagram.com/iroto_sozai.lab/",st:"Instagram",k:""},
+ {t:"note SIOO+ メゾン前夜",s:"野望と研究と試作の記録",u:"",st:"準備中",k:"off"}
+],
+tea:[
+ {t:"note 一席をつくる、その手前。",s:"茶室テーマパークづくりの研究ノート",u:"https://note.com/sinyaoono",st:"公開中",k:""}
+]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+for(const k in L){
+ document.getElementById("g-"+k).innerHTML=L[k].map(x=>{
+  const inner=`<span class="t">${esc(x.t)}</span><span class="s">${esc(x.s)}</span><span class="st">${esc(x.st)}</span>`;
+  return x.u?`<a class="lk ${x.k}" href="${esc(x.u)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="lk ${x.k}">${inner}</div>`;
+ }).join("");
+}
+/* pattern: seeded cipher grid */
+let seed=2600;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const P=["#111214","#111214","#111214","#3a3d43","#8a8d93","#111214"];
+const n=8,c=60;let s="";
+for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+ const X=x*c,Y=y*c,v=r(),col=P[Math.floor(r()*P.length)],rot=Math.floor(r()*4)*90;
+ const g=`transform="rotate(${rot} ${X+c/2} ${Y+c/2})"`;
+ if(v<.3)s+=`<path ${g} d="M${X} ${Y+c}A${c} ${c} 0 0 1 ${X+c} ${Y}" fill="none" stroke="${col}" stroke-width="5"/>`;
+ else if(v<.5)s+=`<circle cx="${X+c/2}" cy="${Y+c/2}" r="${c*.18+r()*c*.16}" fill="${col}"/>`;
+ else if(v<.68)s+=`<path ${g} d="M${X} ${Y}H${X+c}V${Y+c}Z" fill="${col}" opacity=".85"/>`;
+ else if(v<.82){for(let i=0;i<3;i++)s+=`<circle cx="${X+12+i*18}" cy="${Y+c/2}" r="4" fill="${col}"/>`}
+ else s+=`<path ${g} d="M${X+c/2} ${Y}A${c/2} ${c/2} 0 0 1 ${X+c/2} ${Y+c}" fill="none" stroke="${col}" stroke-width="3"/>`;
+}
+document.getElementById("art").innerHTML=`<rect width="480" height="480" fill="#ffffff"/>`+s;
+}
+</script>
+</body>
+</html>
