@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>色を選ぶ部屋 | SIOO+ art 本館</title>
+<meta name="description" content="SINYA OONOの手描きの線画を1枚、塗り方をひとつ選んで、組み合わせを大きく見る部屋。">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1c1d20;--mute:#5d6066;--line:#dcdcd8;--on:#1f3f7d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+main{max-width:1360px;margin:auto;padding:clamp(16px,3vw,40px) max(3vw,16px) 48px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:clamp(20px,3.5vw,56px);align-items:start}
+h1{margin:0 0 6px;font-size:clamp(28px,3.6vw,42px);line-height:1.2}
+h2{margin:26px 0 10px;font-size:18px}
+p{margin:0}
+#wall{position:sticky;top:20px}
+#open{display:flex;align-items:center;justify-content:center;width:100%;height:min(78vh,820px);padding:0;border:0;background:#fff;cursor:zoom-in}
+#pic{display:block;max-width:100%;max-height:100%;box-shadow:0 1px 3px #0002,0 14px 34px #0000001f}
+#lines{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px 10px}
+.c{padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.c img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+#lines img{aspect-ratio:2/1}
+.c b{display:block;margin-top:5px;font-size:14px;line-height:1.35;font-weight:500}
+.c i{display:block;font-style:normal;font-size:13px;line-height:1.35;color:var(--on)}
+.c[aria-pressed=true] img{outline:3px solid var(--on);outline-offset:2px}
+.c[aria-pressed=true] b{font-weight:700}
+button:focus-visible{outline:3px solid var(--on);outline-offset:4px}
+#res{margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+#name{font-size:22px;font-weight:700;line-height:1.35}
+#desc,.s{color:var(--mute)}.s{font-size:14px;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{font:inherit;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #b9bbc0;background:#fff;color:var(--ink);cursor:pointer}
+.btn[aria-pressed=true],.main{background:var(--on);border-color:var(--on);color:#fff}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff}
+#pan{width:100%;height:100%;overflow:auto;cursor:zoom-out}#pan img{display:block;width:max(1500px,150vw);max-width:none}
+#form{width:min(560px,calc(100vw - 32px));height:auto;max-height:calc(100dvh - 32px);margin:auto;padding:24px;overflow:auto}#form::backdrop{background:#1c1d2066}#form h2{margin:0 0 6px;font-size:22px}
+#form label{display:block;margin:14px 0 4px;font-weight:500}#form textarea{display:block;width:100%;font:inherit;line-height:1.6;padding:10px 12px;border:1px solid #8d9096;border-radius:6px;resize:vertical;color:inherit;background:#fff}#mail{display:inline-flex;align-items:center;text-decoration:none}[hidden]{display:none!important}
+#x{position:fixed;top:14px;right:18px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);gap:8px}#wall{top:0;z-index:1;background:#fff;padding:8px 0;border-bottom:1px solid var(--line)}#open{height:42vh}}
+</style></head><body>
+<p style="padding:8px max(3vw,16px) 0"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px;color:inherit;text-underline-offset:4px">← SIOO+ art 本館へ戻る</a></p>
+<main><div id="wall"><button id="open" aria-label="近くで見る"><img id="pic" alt=""></button></div>
+<section><h1>色を選ぶ部屋</h1><p>線画を1枚、色をひとつ。組み合わせると、あなたの1枚になります。</p>
+<h2>線画を選ぶ</h2><div id="lines"></div>
+<h2>色を選ぶ</h2><div id="cols"></div>
+<div id="res"><p id="name" aria-live="polite"></p><p id="desc"></p>
+<div class="row"><button class="btn" id="raw" aria-pressed="false">線だけを見る</button><button class="btn main" id="ask">この絵について問い合わせる</button></div>
+<p class="s">線はSINYA OONOの手描きです。色はAIがデジタルで、色鉛筆の質感に塗っています。画面と印刷では色味が変わることがあります。</p></div>
+</section></main>
+<dialog id="dlg" aria-label="近くで見る"><div id="pan"><img id="big" alt=""></div><button class="btn" id="x">閉じる</button></dialog>
+<dialog id="form" aria-labelledby="ft"><h2 id="ft">この絵について問い合わせる</h2><p id="fd"></p>
+<label for="msg">問い合わせの文（自由に直せます）</label><textarea id="msg" rows="11"></textarea>
+<div class="row"><a class="btn main" id="mail" hidden>メールを開く</a><button class="btn" id="copy">文をコピー</button><button class="btn" id="fx">閉じる</button></div>
+<p class="s" id="to"></p><p class="s" id="note" role="status"></p></dialog>
+<script>{
+// 問い合わせの届け先。決まったらここにメールアドレスを入れると「メールを開く」が出る。空のあいだはコピーだけ
+const TO='';
+// 線画は縦長に揃える（横のスキャンは時計回りに90度回してから塗る）
+// 線画を足すときは L に1行、色を足すときは P に1行。画像は img/線画-色.jpg と th/線画-色.jpg
+// pick は「作家のおすすめ」に出す色。work はその線画での作品名（色の名前と違うときだけ）
+const L=[{id:'005',n:'四角',w:1500,h:2113,pick:['ai','seiji','tsuki','yugure'],work:{aka:'赤い小石',seiji:'青磁の大石',yuki:'雪どけ道',yoru:'夜の街'}},
+{id:'007',n:'円',w:1500,h:2125,pick:['ai','hana','tsuki','yuki','yoru'],work:{}}];
+const P=[['ai','藍ひと色','藍の濃さだけで'],['sumi','墨の濃淡','鉛筆のグレーだけで'],['seiji','青磁','大きい形にだけ、青磁色を'],['aka','赤い粒','白のなかに、朱がぽつり'],['yuki','雪の日','すきまを青灰に。形は白いまま'],
+['yoru','夜の窓','紺の夜に、灯りがともる'],['tsuki','月あかり','まんなかから、淡い光'],['hana','花びら','下へいくほど、桜色がつもる'],['yugure','夕暮れ','藍から茜へ'],['ame','飴玉','明るい色をいろいろ']];
+const $=i=>document.getElementById(i);let l=L[0],p=P[0],raw=false;
+const title=()=>l.work[p[0]]||p[1],src=(d,k)=>`${d}/${l.id}-${k}.jpg`;
+const card=(k,v,on,img,name,tag)=>`<button class="c" data-${k}="${v}" aria-pressed="${on}"><img src="${img}" alt=""><b>${name}</b>${tag?`<i>${tag}</i>`:''}</button>`;
+function draw(){
+  $('lines').innerHTML=L.map(a=>card('l',a.id,a===l,`th/${a.id}-line.jpg`,`${a.n}（#${a.id}）`)).join('');
+  $('cols').innerHTML=P.map(a=>card('p',a[0],a===p,src('th',a[0]),a[1],l.pick.includes(a[0])?'作家のおすすめ':'')).join('');
+  const i=$('pic');i.width=l.w;i.height=l.h;i.style.width=i.style.height='auto';i.src=$('big').src=src('img',raw?'line':p[0]);
+  i.alt=$('big').alt=raw?`${l.n}の線画`:`${l.n}の線画に「${title()}」の色をのせた絵`;
+  $('name').textContent=`${title()}　${l.n}の線画 #${l.id}`;$('desc').textContent=p[2];$('raw').setAttribute('aria-pressed',raw)}
+function tap(box,key,fn){$(box).onclick=e=>{const c=e.target.closest('.c');if(!c)return;const v=c.dataset[key];fn(v);raw=false;draw();$(box).querySelector(`[data-${key}="${v}"]`).focus({preventScroll:true})}}
+tap('lines','l',v=>l=L.find(a=>a.id===v));tap('cols','p',v=>p=P.find(a=>a[0]===v));
+$('raw').onclick=()=>{raw=!raw;draw()};
+$('open').onclick=()=>{$('dlg').showModal();const s=$('pan');s.scrollLeft=(s.scrollWidth-s.clientWidth)/2;s.scrollTop=(s.scrollHeight-s.clientHeight)/2};
+$('x').onclick=$('pan').onclick=()=>$('dlg').close();
+const pair=()=>`線画 #${l.id}（${l.n}）× ${p[1]}`+(title()===p[1]?'':`（作品名：${title()}）`);
+let last='';// 組み合わせを変えたら文を作り直す。同じ組み合わせなら、書きかけを残す
+$('ask').onclick=()=>{if(last!==pair()){last=pair();$('msg').value=`「色を選ぶ部屋」の絵について問い合わせます。\n\n気になっている絵：${last}\n\n聞きたいこと：\n\n\nお名前：\n`}
+  $('fd').textContent=`${title()}　${l.n}の線画 #${l.id}`;$('mail').hidden=!TO;$('to').textContent=TO?`宛先：${TO}`:'届け先は準備中です。いまは文のコピーだけできます。';$('note').textContent='';mail();$('form').showModal()};
+function mail(){if(TO)$('mail').href=`mailto:${TO}?subject=${encodeURIComponent('絵の問い合わせ：'+pair())}&body=${encodeURIComponent($('msg').value.replace(/\n/g,'\r\n'))}`}
+$('msg').oninput=mail;$('fx').onclick=()=>$('form').close();
+$('copy').onclick=()=>navigator.clipboard.writeText($('msg').value).then(()=>$('note').textContent='コピーしました。',()=>{$('msg').select();$('note').textContent='コピーできませんでした。文を選んであるので、そのままコピーしてください。'});
+// 本館とのつなぎ：#007-yoru の形で開くと、その組み合わせから始まる。問い合わせは本館の欄へ渡す
+{const m=/^#(\d{3})-([a-z]+)$/.exec(location.hash);if(m){l=L.find(a=>a.id===m[1])||l;p=P.find(a=>a[0]===m[2])||p}}
+$('ask').onclick=()=>{location.href=`../index.html#ask-${l.id}-${p[0]}`};
+draw();
+}</script></body></html>

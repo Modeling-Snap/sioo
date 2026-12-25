@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIOO+ art 本館</title>
+<meta name="description" content="SINYA OONOの手描きパターンアートの原画を見る場所。線画と色鉛筆の14点を、近くで、好きな向きで。">
+<meta property="og:title" content="SIOO+ art 本館"><meta property="og:description" content="手描きのパターンアート。線画と色鉛筆の原画を見る場所。"><meta property="og:type" content="website"><meta property="og:url" content="https://modeling-snap.github.io/sioo/honkan/"><meta property="og:image" content="https://modeling-snap.github.io/sioo/honkan/w/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://modeling-snap.github.io/sioo/honkan/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#111;--mute:#5a5c60;--line:#d9d9d6;--g:max(4vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-underline-offset:4px}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.logo{display:block;fill:currentColor}
+.in{padding-inline:var(--g)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:8px var(--g)}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:1px solid var(--ink);background:#fff;border-radius:0;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.go{background:var(--ink);color:#fff}.btn.go:hover{background:#fff;color:var(--ink)}
+/* 入口 */
+.top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px clamp(24px,5vw,80px);align-items:end;padding-block:clamp(12px,3vw,36px) clamp(18px,3vw,36px)}
+.top .logo{width:min(60vw,1100px)}
+.top p{max-width:22em;font-size:clamp(16px,1.3vw,19px)}
+.art{font-family:Archivo,"Arial Black",sans-serif;font-stretch:125%;font-weight:600;line-height:1;letter-spacing:-.02em}
+.top b{display:flex;align-items:baseline;gap:.4em;font-size:clamp(20px,1.9vw,28px);line-height:1;margin-bottom:12px}.top .art{font-size:clamp(44px,4.6vw,72px)}
+#hero{position:relative;height:clamp(300px,60vh,760px);overflow:hidden;background:#fff}
+#hero img,#hero canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+#hero canvas{cursor:crosshair;touch-action:pan-y}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-top:12px}
+.cap p:last-child{display:flex;gap:8px}
+.sm{font-size:14px;color:var(--mute)}
+section{padding-block:clamp(64px,9vw,136px) 0}
+h2{font-size:clamp(30px,4vw,52px);line-height:1.2;font-weight:700}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 5vw;align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.head p{max-width:34em}
+/* 原画の壁 */
+#wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(32px,4vw,64px) clamp(14px,2.6vw,40px)}
+#wall p{grid-column:span 2;align-self:center;padding-left:clamp(0px,3vw,48px);font-weight:700;font-size:clamp(28px,4vw,52px);line-height:1.45}
+.wk{padding:0;border:0;background:none;text-align:left;cursor:zoom-in}
+.wk img{display:block;width:100%;aspect-ratio:.705;object-fit:cover;box-shadow:0 0 0 1px #0000000f,0 1px 2px #0002,0 16px 30px -12px #00000038;transition:transform .35s}
+.wk:hover img{transform:translateY(-4px)}
+.wk b{display:block;margin-top:14px;line-height:1.4}
+.wk span{display:block;font-size:14px;line-height:1.5;color:var(--mute)}
+/* 描き方 */
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--ink)}
+.how figure+figure{border-left:1px solid var(--ink)}
+.how img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.how figcaption{padding:14px var(--g) 18px;border-top:1px solid var(--ink)}
+.how b{display:block;font-size:clamp(17px,1.7vw,22px);line-height:1.4}
+/* 色 */
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.cols a{position:relative;display:block;aspect-ratio:1.42;overflow:hidden;text-decoration:none;background:#eee}
+.cols img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.cols a:hover img{transform:scale(1.05)}
+.cols span{position:absolute;left:0;bottom:0;background:#fff;padding:4px 12px 2px 10px;font-size:15px;line-height:1.5}
+.cols a:focus-visible{outline-offset:-3px}
+/* 別館 */
+.inv{position:relative;margin-top:clamp(64px,9vw,136px);padding-block:clamp(72px,11vw,170px);background:#000;color:#fff;overflow:hidden}
+.inv>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inv>div{position:relative}
+.inv .box{background:#000;padding:clamp(20px,3vw,44px);width:min(100%,900px)}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(20px,3vw,44px);margin-top:28px}
+.doors a{display:block;border-top:1px solid #fff;padding:16px 0 10px;text-decoration:none}
+.doors a:hover b{text-decoration:underline;text-underline-offset:6px}
+.doors b{display:block;font-size:22px;line-height:1.4}.doors span{color:#c9cacc}
+.inv :focus-visible{outline-color:#fff}
+/* 問い合わせ */
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 5vw;align-items:start}
+#pick{display:flex;gap:16px;align-items:center;margin-bottom:18px}#pick[hidden]{display:none}
+#pick img{width:120px;aspect-ratio:1;object-fit:cover}
+#pick b{display:block;font-size:20px;line-height:1.4}
+label{display:block;font-weight:700;margin-bottom:6px}
+textarea{display:block;width:100%;min-height:190px;padding:14px;border:1px solid var(--ink);border-radius:0;background:#fff;line-height:1.7;resize:vertical}
+.acts{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:12px}
+footer{margin-top:clamp(64px,9vw,136px);border-top:1px solid var(--ink);padding-block:28px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:end}
+footer .logo{width:190px}.sig{display:flex;align-items:flex-end;gap:12px;margin-bottom:14px}.sig .art{font-size:26px;line-height:.76}
+footer nav{padding:0}
+/* 近くで見る */
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#fff;color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#st{position:relative;overflow:hidden;display:grid;place-items:center;background:#fff}
+#st.z{overflow:auto;display:block;cursor:zoom-out}
+#pp{position:relative;flex:none;cursor:zoom-in;box-shadow:0 0 0 1px #0000000f,0 18px 40px -14px #00000040}
+#pp img{position:absolute;left:50%;top:50%;display:block}
+#bar{border-top:1px solid var(--ink);padding:12px var(--g) 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;align-items:center;background:#fff}
+#vt{font-size:20px;line-height:1.4}#vn{font-size:14px;color:var(--mute);line-height:1.55}
+#mix{display:flex;align-items:center;gap:12px;font-size:14px}#mix[hidden]{display:none}
+#mix input{width:min(240px,40vw);height:44px;accent-color:#111}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media(max-width:760px){
+.top,.head,.ask{grid-template-columns:minmax(0,1fr)}.top .logo{width:100%}
+#hero{height:52vh}
+#wall{grid-template-columns:1fr 1fr}#wall p{padding:8px 0 0}
+.how{grid-template-columns:minmax(0,1fr)}.how figure+figure{border-left:0;border-top:1px solid var(--ink)}.how figure{display:grid;grid-template-columns:42% minmax(0,1fr);align-items:center}.how figcaption{border-top:0;border-left:1px solid var(--ink);align-self:stretch;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
+.cols{grid-template-columns:1fr 1fr}.doors{grid-template-columns:minmax(0,1fr)}
+#bar{grid-template-columns:minmax(0,1fr)}.ctl{justify-content:flex-start}.ctl .btn{padding:8px 13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header>
+<nav aria-label="館内"><a href="#genga">原画</a><a href="#kakikata">描き方</a><a href="iro/index.html">色を選ぶ部屋</a><a href="#bekkan">別館</a><a href="#ask">問い合わせ</a></nav>
+<div class="top in"><h1><svg class="logo" viewBox="111.67 100 4837.33 768" role="img" aria-label="SIOO+"><path d="M1008.22 324.75C1008.22 308.04 1004.01 298.24 998.28 291.11C991.98 283.29 979.28 273.08 952.43 263.14C925.31 253.11 886.78 244.55 833.85 238.70C781.32 232.89 716.29 229.93 637.77 229.93C559.17 229.93 493.21 232.72 439.30 238.24C385.04 243.80 344.44 251.98 315.28 261.76C286.03 271.58 271.89 281.74 265.14 289.17C259.55 295.32 256.00 302.79 256.00 315.71C256.00 327.66 258.89 330.51 260.75 332.32C265.12 336.56 277.13 344.57 308.09 353.42C338.18 362.02 380.73 369.82 437.48 377.57C493.87 385.27 563.22 392.87 646.20 401.95C729.37 411.04 800.66 418.82 861.81 427.39C922.56 435.91 974.64 445.33 1018.34 458.63C1061.49 471.77 1102.08 490.47 1131.64 521.13C1163.07 553.73 1175.55 592.98 1175.55 634.74C1175.55 676.40 1163.24 716.09 1134.54 750.30C1106.59 783.60 1067.15 806.91 1021.64 823.44C976.27 839.93 921.87 850.83 859.06 857.80C795.88 864.80 722.52 868.00 637.77 868.00C552.93 868.00 480.06 864.61 417.64 857.14C355.61 849.71 302.00 838.02 257.46 820.18C212.43 802.14 174.58 776.89 148.46 741.72C122.10 706.25 111.67 666.06 111.67 624.65L253.67 624.65C253.67 645.67 258.70 658.99 265.89 668.68C273.32 678.67 287.10 690.21 314.42 701.16C342.24 712.30 381.69 721.80 436.06 728.31C490.04 734.77 556.91 738.07 637.77 738.07C718.73 738.07 786.57 734.96 841.98 728.81C897.75 722.63 939.34 713.55 969.23 702.69C999.00 691.87 1014.10 680.47 1021.90 671.18C1028.93 662.79 1033.55 651.99 1033.55 634.74C1033.55 617.91 1029.26 611.33 1025.15 607.08C1019.17 600.88 1005.46 591.65 973.50 581.92C942.09 572.35 898.27 563.95 840.30 555.83C782.75 547.76 712.52 540.05 629.35 530.96C546.36 521.88 476.13 514.22 416.51 506.07C357.25 497.98 307.35 489.33 265.74 477.44C225.00 465.79 186.05 449.25 157.39 421.41C126.22 391.13 114.00 354.31 114.00 315.71C114.00 275.87 126.87 238.11 155.94 206.11C183.86 175.38 222.64 154.45 266.39 139.77C310.25 125.06 362.74 115.34 423.51 109.12C484.64 102.86 555.64 100.00 637.77 100.00C719.99 100.00 790.51 103.03 850.88 109.71C910.87 116.34 962.61 126.76 1005.66 142.69C1048.99 158.72 1086.38 181.46 1112.63 214.08C1139.44 247.40 1150.22 285.54 1150.22 324.75ZM1341.61 849.00L1483.61 849.00L1483.61 119.00L1341.61 119.00L1341.61 849.00ZM2707.31 484.00C2707.31 401.09 2673.05 342.27 2605.96 301.18C2534.44 257.38 2419.07 229.93 2251.78 229.93C2084.50 229.93 1969.13 257.38 1897.60 301.18C1830.52 342.27 1796.26 401.09 1796.26 484.00C1796.26 566.91 1830.52 625.73 1897.60 666.82C1969.13 710.62 2084.50 738.07 2251.78 738.07C2419.07 738.07 2534.44 710.62 2605.96 666.82C2673.05 625.73 2707.31 566.91 2707.31 484.00ZM2849.31 484.00C2849.31 607.18 2794.18 707.89 2684.95 774.79C2580.16 838.98 2432.27 868.00 2251.78 868.00C2071.30 868.00 1923.41 838.98 1818.61 774.79C1709.38 707.89 1654.26 607.18 1654.26 484.00C1654.26 360.82 1709.38 260.11 1818.61 193.21C1923.41 129.02 2071.30 100.00 2251.78 100.00C2432.27 100.00 2580.16 129.02 2684.95 193.21C2794.18 260.11 2849.31 360.82 2849.31 484.00ZM4017.65 484.00C4017.65 401.09 3983.39 342.27 3916.31 301.18C3844.78 257.38 3729.41 229.93 3562.13 229.93C3394.84 229.93 3279.47 257.38 3207.94 301.18C3140.86 342.27 3106.60 401.09 3106.60 484.00C3106.60 566.91 3140.86 625.73 3207.94 666.82C3279.47 710.62 3394.84 738.07 3562.13 738.07C3729.41 738.07 3844.78 710.62 3916.31 666.82C3983.39 625.73 4017.65 566.91 4017.65 484.00ZM4159.65 484.00C4159.65 607.18 4104.53 707.89 3995.30 774.79C3890.50 838.98 3742.61 868.00 3562.13 868.00C3381.64 868.00 3233.75 838.98 3128.95 774.79C3019.72 707.89 2964.60 607.18 2964.60 484.00C2964.60 360.82 3019.72 260.11 3128.95 193.21C3233.75 129.02 3381.64 100.00 3562.13 100.00C3742.61 100.00 3890.50 129.02 3995.30 193.21C4104.53 260.11 4159.65 360.82 4159.65 484.00ZM4555.77 754.00L4697.77 754.00L4697.77 548.97L4948.75 548.97L4948.75 419.03L4697.77 419.03L4697.77 214.00L4555.77 214.00L4555.77 419.03L4304.80 419.03L4304.80 548.97L4555.77 548.97L4555.77 754.00Z"/></svg></h1><p><b><span class="art" lang="en">art</span>本館</b>SINYA OONOのパターンアート。手で描いた線と、色鉛筆の原画を見る場所です。</p></div>
+<div id="hero"><img src="w/005-pair.jpg" alt="傾いた大小の四角が全面に並ぶ線画"><canvas id="cv" aria-hidden="true"></canvas></div>
+<div class="cap in"><p>線の上をなぞると、色がつきます。<br><span class="sm">#005 線画 2020.3.16 ／ #P009 同じ線に色鉛筆</span></p><p><button class="btn" id="all">全部塗る</button><button class="btn" id="none">線に戻す</button></p></div>
+</header>
+<main>
+<section id="genga" class="in"><div class="head"><h2>原画</h2><p>2019年から2020年に描いた14点です。作品に上下の決まりはありません。題名は出さず、番号だけで並べています。近くに寄って、好きな向きに回してみてください。</p></div><div id="wall"></div></section>
+<section id="kakikata"><div class="head in"><h2>描き方</h2><p>線で描いて、コピーをとり、コピーに色を載せます。だから線の原画が残り、同じ線から色のある絵が生まれます。</p></div>
+<div class="how"><figure><img src="t/how-1.jpg" alt="直角に折れた形の線画の一部"><figcaption><b>線で描く</b><span class="sm">#003　2019.11.2</span></figcaption></figure><figure><img src="t/how-1.jpg" alt="同じ線画のコピー" style="filter:contrast(1.5) grayscale(1)"><figcaption><b>コピーして、原画を残す</b><span class="sm">コピーのイメージ</span></figcaption></figure><figure><img src="t/how-3.jpg" alt="同じ線に、グレーの濃淡で色を載せたもの"><figcaption><b>コピーに色を載せる</b><span class="sm">#P007　2020.3（推定）</span></figcaption></figure></div></section>
+<section id="iro"><div class="head in"><h2>色を選ぶ部屋</h2><div><p>この部屋では、色を載せるところをあなたが選びます。線画を1枚、塗り方をひとつ。</p><p class="sm">線は手描き、色はAIがデジタルで塗ったプリント用の版です。原画とは別のものとして扱っています。</p><p style="margin-top:16px"><a class="btn" href="iro/index.html">部屋に入る</a></p></div></div>
+<div class="cols" id="cols"></div></section>
+<div class="inv" id="bekkan"><img src="w/007-inv.jpg" alt="" loading="lazy"><div class="in"><div class="box"><h2>別館は、反転した世界</h2><p style="margin-top:12px">本館の白を裏返した先に、AIたちが原画を読み解いた部屋があります。</p>
+<div class="doors"><a href="https://modeling-snap.github.io/sioo-cosmic-cipher-archive/" target="_blank" rel="noopener"><b>ANNEX</b><span>Geminiによる再解釈</span></a><a href="https://modeling-snap.github.io/sioo-cosmic-cipher-archive/annex2/" target="_blank" rel="noopener"><b>ANNEX 2</b><span>Claudeによる再解釈</span></a></div></div></div></div>
+<section id="ask" class="in ask"><div><h2>問い合わせ</h2><p style="margin-top:14px;max-width:28em">作品のこと、色を選ぶ部屋で見つけた組み合わせのこと。気になったことを送ってください。</p><p style="margin-top:14px"><a id="ad" href="mailto:mds%2Bart@modeling-snap.com" style="overflow-wrap:anywhere">mds+art@modeling-snap.com</a></p></div>
+<div><div id="pick" hidden><img id="pi" alt=""><p><b id="pn"></b><a href="iro/index.html">選び直す</a></p></div>
+<label for="msg">問い合わせの文</label><textarea id="msg">SIOO+ art 本館を見ました。
+
+</textarea><div class="acts"><a class="btn go" id="ml" href="mailto:mds%2Bart@modeling-snap.com">メールを開く</a><button class="btn" id="cp">文をコピー</button><p class="sm" id="cn" role="status">メールが開かないときは、文をコピーして、上のアドレスに送ってください。</p></div></div></section>
+</main>
+<footer class="in"><div><div class="sig"><svg class="logo" viewBox="111.67 100 4837.33 768" aria-hidden="true"><path d="M1008.22 324.75C1008.22 308.04 1004.01 298.24 998.28 291.11C991.98 283.29 979.28 273.08 952.43 263.14C925.31 253.11 886.78 244.55 833.85 238.70C781.32 232.89 716.29 229.93 637.77 229.93C559.17 229.93 493.21 232.72 439.30 238.24C385.04 243.80 344.44 251.98 315.28 261.76C286.03 271.58 271.89 281.74 265.14 289.17C259.55 295.32 256.00 302.79 256.00 315.71C256.00 327.66 258.89 330.51 260.75 332.32C265.12 336.56 277.13 344.57 308.09 353.42C338.18 362.02 380.73 369.82 437.48 377.57C493.87 385.27 563.22 392.87 646.20 401.95C729.37 411.04 800.66 418.82 861.81 427.39C922.56 435.91 974.64 445.33 1018.34 458.63C1061.49 471.77 1102.08 490.47 1131.64 521.13C1163.07 553.73 1175.55 592.98 1175.55 634.74C1175.55 676.40 1163.24 716.09 1134.54 750.30C1106.59 783.60 1067.15 806.91 1021.64 823.44C976.27 839.93 921.87 850.83 859.06 857.80C795.88 864.80 722.52 868.00 637.77 868.00C552.93 868.00 480.06 864.61 417.64 857.14C355.61 849.71 302.00 838.02 257.46 820.18C212.43 802.14 174.58 776.89 148.46 741.72C122.10 706.25 111.67 666.06 111.67 624.65L253.67 624.65C253.67 645.67 258.70 658.99 265.89 668.68C273.32 678.67 287.10 690.21 314.42 701.16C342.24 712.30 381.69 721.80 436.06 728.31C490.04 734.77 556.91 738.07 637.77 738.07C718.73 738.07 786.57 734.96 841.98 728.81C897.75 722.63 939.34 713.55 969.23 702.69C999.00 691.87 1014.10 680.47 1021.90 671.18C1028.93 662.79 1033.55 651.99 1033.55 634.74C1033.55 617.91 1029.26 611.33 1025.15 607.08C1019.17 600.88 1005.46 591.65 973.50 581.92C942.09 572.35 898.27 563.95 840.30 555.83C782.75 547.76 712.52 540.05 629.35 530.96C546.36 521.88 476.13 514.22 416.51 506.07C357.25 497.98 307.35 489.33 265.74 477.44C225.00 465.79 186.05 449.25 157.39 421.41C126.22 391.13 114.00 354.31 114.00 315.71C114.00 275.87 126.87 238.11 155.94 206.11C183.86 175.38 222.64 154.45 266.39 139.77C310.25 125.06 362.74 115.34 423.51 109.12C484.64 102.86 555.64 100.00 637.77 100.00C719.99 100.00 790.51 103.03 850.88 109.71C910.87 116.34 962.61 126.76 1005.66 142.69C1048.99 158.72 1086.38 181.46 1112.63 214.08C1139.44 247.40 1150.22 285.54 1150.22 324.75ZM1341.61 849.00L1483.61 849.00L1483.61 119.00L1341.61 119.00L1341.61 849.00ZM2707.31 484.00C2707.31 401.09 2673.05 342.27 2605.96 301.18C2534.44 257.38 2419.07 229.93 2251.78 229.93C2084.50 229.93 1969.13 257.38 1897.60 301.18C1830.52 342.27 1796.26 401.09 1796.26 484.00C1796.26 566.91 1830.52 625.73 1897.60 666.82C1969.13 710.62 2084.50 738.07 2251.78 738.07C2419.07 738.07 2534.44 710.62 2605.96 666.82C2673.05 625.73 2707.31 566.91 2707.31 484.00ZM2849.31 484.00C2849.31 607.18 2794.18 707.89 2684.95 774.79C2580.16 838.98 2432.27 868.00 2251.78 868.00C2071.30 868.00 1923.41 838.98 1818.61 774.79C1709.38 707.89 1654.26 607.18 1654.26 484.00C1654.26 360.82 1709.38 260.11 1818.61 193.21C1923.41 129.02 2071.30 100.00 2251.78 100.00C2432.27 100.00 2580.16 129.02 2684.95 193.21C2794.18 260.11 2849.31 360.82 2849.31 484.00ZM4017.65 484.00C4017.65 401.09 3983.39 342.27 3916.31 301.18C3844.78 257.38 3729.41 229.93 3562.13 229.93C3394.84 229.93 3279.47 257.38 3207.94 301.18C3140.86 342.27 3106.60 401.09 3106.60 484.00C3106.60 566.91 3140.86 625.73 3207.94 666.82C3279.47 710.62 3394.84 738.07 3562.13 738.07C3729.41 738.07 3844.78 710.62 3916.31 666.82C3983.39 625.73 4017.65 566.91 4017.65 484.00ZM4159.65 484.00C4159.65 607.18 4104.53 707.89 3995.30 774.79C3890.50 838.98 3742.61 868.00 3562.13 868.00C3381.64 868.00 3233.75 838.98 3128.95 774.79C3019.72 707.89 2964.60 607.18 2964.60 484.00C2964.60 360.82 3019.72 260.11 3128.95 193.21C3233.75 129.02 3381.64 100.00 3562.13 100.00C3742.61 100.00 3890.50 129.02 3995.30 193.21C4104.53 260.11 4159.65 360.82 4159.65 484.00ZM4555.77 754.00L4697.77 754.00L4697.77 548.97L4948.75 548.97L4948.75 419.03L4697.77 419.03L4697.77 214.00L4555.77 214.00L4555.77 419.03L4304.80 419.03L4304.80 548.97L4555.77 548.97L4555.77 754.00Z"/></svg><span class="art" lang="en">art</span></div><p>大野 慎也　SINYA OONO</p></div><nav aria-label="ほかの場所"><a href="https://www.instagram.com/composition_sioo/" target="_blank" rel="noopener">Instagram @composition_sioo</a><a href="https://modeling-snap.github.io/sioo/" target="_blank" rel="noopener">SIOO+ の入口</a></nav></footer>
+<dialog id="dlg" aria-labelledby="vt"><div id="st"><div id="pp"></div></div><div id="bar"><div><h3 id="vt"></h3><p id="vn"></p></div><div><div id="mix" hidden><label for="mx" style="margin:0;font-weight:400">線</label><input id="mx" type="range" min="0" max="100" value="100" aria-label="線と色の重ね具合"><span>色</span></div><div class="ctl"><button class="btn" id="pv">前へ</button><button class="btn" id="nx">次へ</button><button class="btn" id="rt">回す</button><button class="btn" id="zm">近くで</button><button class="btn" id="cl">閉じる</button></div></div></div></dialog>
+<script>{
+const $=i=>document.getElementById(i);
+// 原画：ファイル名・番号・文（公開済みのキャプションのまま）・同じ線を重ねて見る組
+const W={
+'p002':['#P002','色鉛筆 ／ 2019.6.7',''],
+'p001-c':['#P001_C','色鉛筆 ／ 2019.6.9','塗らずに白のまま残した円もある。#007と同じ「円」の型の、別の絵'],
+'p003':['#P003','色鉛筆 ／ 2019.6.20',''],
+'p004':['#P004','色鉛筆 ／ 2019.6.20〜6.26','制作は4日に分けて、合計3時間48分。#003と同じ「直角の断片」の型の、別の絵'],
+'p006':['#P006','色鉛筆 ／ 2019.6.28〜7.1','制作は5回に分けて、合計5時間33分'],
+'p005':['#P005','色鉛筆 ／ 2019.7〜12','制作時間の合計は5時間03分。裏に butterfly、grass とメモ書きがある'],
+'003':['#003','線画 ／ 2019.11.2','#P007と同じ線',['003','p007'],0],
+'p007':['#P007','色付け（グレー）／ 2020.3（推定）','#003と同じ線',['003','p007'],100],
+'004':['#004','線画 ／ 2020.3.10・3.12','#P008と同じ線'],
+'p008':['#P008','色鉛筆（青）／ 2020.3（推定）','#004と同じ線'],
+'006':['#006','線画 ／ 2020.3.20','整合を取るつもりが、つなぐ線が1本ずれた。中央やや右に1か所'],
+'005':['#005','線画 ／ 2020.3.16','#P009と同じ線',['005','p009'],0],
+'p009':['#P009','色鉛筆（暖色）／ 2020年（推定）','#005と同じ線',['005','p009'],100],
+'007':['#007','線画 ／ 2020.3.20','']};
+const O=['p002','p001-c','p003','p004','p006','p005','003','p007','004','p008','005','p009','006','007'];
+$('wall').innerHTML=O.map(k=>`<button class="wk" data-k="${k}"><img src="t/${k}.jpg" alt="${W[k][0]} ${W[k][1]}" loading="lazy"><b>${W[k][0]}</b><span>${W[k][1]}${/^#P?\d+と同じ線$/.test(W[k][2])?'<br>'+W[k][2]:''}</span></button>`).join('')+'<p>何が見える？<br>何を感じる？</p>';
+// 色を選ぶ部屋の見本：線画-色, 名前
+const C=[['007','yoru','夜の窓'],['005','tsuki','月あかり'],['007','hana','花びら'],['005','ai','藍ひと色'],['007','yuki','雪の日'],['005','yugure','夕暮れ'],['007','ai','藍ひと色'],['005','seiji','青磁の大石'],['007','tsuki','月あかり'],['005','yoru','夜の街']];
+$('cols').innerHTML=C.map(c=>`<a href="iro/index.html#${c[0]}-${c[1]}"><img src="t/c-${c[0]}-${c[1]}.jpg" alt="線画#${c[0]}に「${c[2]}」の色" loading="lazy"><span>${c[2]}</span></a>`).join('');
+// 入口の絵：なぞったところに、同じ線の色鉛筆の版が現れる
+{const cv=$('cv'),x=cv.getContext('2d'),im=new Image(),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let last=null,run=0,touched=false;
+im.onload=()=>{cv.width=im.width;cv.height=im.height;x.lineCap=x.lineJoin='round';x.strokeStyle=x.createPattern(im,'no-repeat');
+ const w=im.width,h=im.height,a=t=>[w*(-.05+.62*t),h*(.5+.24*Math.sin(t*15))];
+ if(calm){for(let t=0;t<1;t+=.02)dab(a(t),a(t+.02),190);return}
+ let t0;(function f(t){if(touched)return;t0??=t;const p=Math.min(1,(t-t0)/3200),q=p*p*(3-2*p);for(;run<q;run+=.01)dab(a(run),a(run+.01),190);if(p<1)requestAnimationFrame(f)})(performance.now())};
+function dab(p,q,s){x.lineWidth=s;x.beginPath();x.moveTo(...p);x.lineTo(q[0]+.01,q[1]);x.stroke()}
+const at=e=>{const b=cv.getBoundingClientRect(),s=Math.max(b.width/cv.width,b.height/cv.height);return[(e.clientX-b.left-(b.width-cv.width*s)/2)/s,(e.clientY-b.top-(b.height-cv.height*s)/2)/s,s]};
+const go=e=>{if(!im.complete)return;touched=true;const p=at(e);dab(last||p,p,Math.max(90,90/p[2]));last=p};
+cv.onpointerdown=go;cv.onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)go(e)};cv.onpointerleave=cv.onpointerup=cv.onpointercancel=()=>last=null;
+$('all').onclick=()=>{touched=true;x.drawImage(im,0,0)};$('none').onclick=()=>{touched=true;x.clearRect(0,0,cv.width,cv.height)};
+im.src='w/p009-pair.jpg'}
+// 近くで見る
+{let k,rot=0,z=false;const st=$('st'),pp=$('pp'),dl=$('dlg');
+function size(){const v=W[k],b=st.getBoundingClientRect(),r=1.42,R=rot%180?1/r:r,m=z?0:Math.min(48,b.width*.08);
+ let w=Math.min(b.width-m,(b.height-m)*R);if(z)w=Math.max(b.width,b.height*R,R>1?1800:1270);const h=w/R;pp.style.width=w+'px';pp.style.height=h+'px';
+ for(const i of pp.children){i.style.width=(rot%180?h:w)+'px';i.style.height=(rot%180?w:h)+'px';i.style.transform=`translate(-50%,-50%) rotate(${rot}deg)`}}
+function show(n){k=n;const v=W[k];rot=k==='p006'?270:90;z=false;st.className='';
+ pp.innerHTML=v[3]?v[3].map((i,j)=>`<img src="w/${i}-pair.jpg" alt="${j?'':v[0]}">`).join(''):`<img src="w/${k}.jpg" alt="${v[0]} ${v[1]}">`;
+ $('mix').hidden=!v[3];if(v[3]){$('mx').value=v[4];mix()}
+ $('vt').textContent=`${v[0]}　${v[1]}`;$('vn').textContent=v[2]||'何が見える？何を感じる？';$('zm').textContent='近くで';size()}
+const mix=()=>pp.children[1].style.opacity=$('mx').value/100;
+const zoom=()=>{z=!z;st.className=z?'z':'';$('zm').textContent=z?'全体を':'近くで';size();st.scrollLeft=(st.scrollWidth-st.clientWidth)/2;st.scrollTop=(st.scrollHeight-st.clientHeight)/2};
+const step=d=>show(O[(O.indexOf(k)+d+O.length)%O.length]);
+$('wall').onclick=e=>{const b=e.target.closest('.wk');if(b){dl.showModal();show(b.dataset.k)}};
+$('mx').oninput=mix;$('rt').onclick=()=>{rot=(rot+90)%360;size()};$('zm').onclick=pp.onclick=zoom;$('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);$('cl').onclick=()=>dl.close();
+dl.onclose=()=>document.querySelector(`[data-k="${k}"]`)?.focus();
+dl.onkeydown=e=>{if(e.target.id==='mx')return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
+addEventListener('resize',()=>dl.open&&size())}
+// 問い合わせ：色を選ぶ部屋から #ask-005-tsuki の形で組み合わせを受け取る
+{const N={ai:'藍ひと色',sumi:'墨の濃淡',seiji:'青磁',aka:'赤い粒',yuki:'雪の日',yoru:'夜の窓',tsuki:'月あかり',hana:'花びら',yugure:'夕暮れ',ame:'飴玉'},F={'005':'四角','007':'円'},X={aka:'赤い小石',seiji:'青磁の大石',yuki:'雪どけ道',yoru:'夜の街'},A='SIOO+ art 本館を見ました。\n\n';let auto=A;
+function take(){const m=/^#ask-(\d{3})-([a-z]+)$/.exec(location.hash);if(!m||!F[m[1]]||!N[m[2]])return;
+ const t=`線画 #${m[1]}（${F[m[1]]}）× ${N[m[2]]}${m[1]==='005'&&X[m[2]]?`（作品名：${X[m[2]]}）`:''}`;$('pi').src=`iro/th/${m[1]}-${m[2]}.jpg`;$('pi').alt=t;$('pn').textContent=t;$('pick').hidden=false;
+ if($('msg').value===auto)$('msg').value=auto=`${A}色を選ぶ部屋で選んだ組み合わせについて、問い合わせます。\n${t}\n\n`;$('ask').scrollIntoView()}
+$('ml').onclick=()=>{const m=/^線画 #.*$/m.exec($('msg').value);$('ml').href=`mailto:mds%2Bart@modeling-snap.com?subject=${encodeURIComponent('SIOO+ art 本館から'+(m?'：'+m[0]:'の問い合わせ'))}&body=${encodeURIComponent($('msg').value.replace(/\n/g,'\r\n'))}`};
+addEventListener('hashchange',take);addEventListener('load',take);
+$('cp').onclick=()=>navigator.clipboard.writeText($('msg').value).then(()=>$('cn').textContent='コピーしました。mds+art@modeling-snap.com に送ってください。',()=>{$('msg').select();$('cn').textContent='文を選びました。コピーして使ってください。'})}
+}</script></body></html>
