@@ -20,7 +20,7 @@ p{margin:0}
 .c img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
 #lines img{aspect-ratio:2/1}
 .c b{display:block;margin-top:5px;font-size:14px;line-height:1.35;font-weight:500}
-.c i{display:block;font-style:normal;font-size:13px;line-height:1.35;color:var(--on)}
+.c{display:flex;flex-direction:column;justify-content:flex-start}.c i{word-break:keep-all;display:block;font-style:normal;font-size:13px;line-height:1.35;color:var(--on)}
 .c[aria-pressed=true] img{outline:3px solid var(--on);outline-offset:2px}
 .c[aria-pressed=true] b{font-weight:700}
 button:focus-visible{outline:3px solid var(--on);outline-offset:4px}
@@ -66,7 +66,7 @@ const title=()=>l.work[p[0]]||p[1],src=(d,k)=>`${d}/${l.id}-${k}.jpg`;
 const card=(k,v,on,img,name,tag)=>`<button class="c" data-${k}="${v}" aria-pressed="${on}"><img src="${img}" alt=""><b>${name}</b>${tag?`<i>${tag}</i>`:''}</button>`;
 function draw(){
   $('lines').innerHTML=L.map(a=>card('l',a.id,a===l,`th/${a.id}-line.jpg`,`${a.n}（#${a.id}）`)).join('');
-  $('cols').innerHTML=P.map(a=>card('p',a[0],a===p,src('th',a[0]),a[1],l.pick.includes(a[0])?'作家のおすすめ':'')).join('');
+  $('cols').innerHTML=P.map(a=>card('p',a[0],a===p,src('th',a[0]),a[1],l.pick.includes(a[0])?'作家の<wbr>おすすめ':'')).join('');
   const i=$('pic');i.width=l.w;i.height=l.h;i.style.width=i.style.height='auto';i.src=$('big').src=src('img',raw?'line':p[0]);
   i.alt=$('big').alt=raw?`${l.n}の線画`:`${l.n}の線画に「${title()}」の色をのせた絵`;
   $('name').textContent=`${title()}　${l.n}の線画 #${l.id}`;$('desc').textContent=p[2];$('raw').setAttribute('aria-pressed',raw)}
